@@ -13,3 +13,4 @@ The Terms of use is one of the places where people can read about everything you
 1. The azure face API can't detect yet if people are wearing lenses.
 2. It would be nice if you don't need to take a snapshot.
 3. The azure face API can't guess every age correctly (it thinks I'm 8 years older), an improvement here would be nice. From a certain age we could offer different programs and maybe eventually offer an eye appointment with an AI.
+4. Right now my project looks at the distance between top and bottom of your eyes, when you're far away from the camera the distance seems smaller which reflects in bad vision.
