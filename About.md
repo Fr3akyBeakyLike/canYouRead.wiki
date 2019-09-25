@@ -1,2 +1,0 @@
-# CanYouRead?
-With help of the Azure Face API I've created something that will adjust the font size when people need to focus too much while reading. This will help elder people to find the right font-size and help young people decide if they are in need of some glasses.
