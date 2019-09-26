@@ -30,4 +30,7 @@ In the HTML we will create two blocks. One is the actual application and the oth
 
 ### Block 1
 
+
 ### Block 2
+
+
