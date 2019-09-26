@@ -29,8 +29,24 @@ The application is made with JS, json, HTMl and CSS. We will focus on these lang
 In the HTML we will create two blocks. One is the actual application and the other the block is the one displaying the json.
 
 ### Block 1
-
+<div id="blockOne">
+    <h1>Start the webcam and take a screenshot while reading the words below</h1>
+    <h3 id="answer"></h3>
+    <!-- <label>Take a snapshot of a person</label> -->
+    <video width=745em height=600em id="video" controls autoplay></video>
+    <div id="buttons">
+      <button onclick="startWebcam();">Start WebCam</button>
+      <button id="takeSnap" disabled>Take Snapshot</button>
+      <button onclick="stopWebcam();">Stop WebCam</button>
+    </div>
+  </div>
 
 ### Block 2
+<div>
+    <p>Image:</p>
+    <canvas id="sourceImage"></canvas>
+    <img id="spinner" src="loading.gif" alt="loading" class="hidden">
+    <pre id="responseArea"></pre>
+  </div>
 
 
