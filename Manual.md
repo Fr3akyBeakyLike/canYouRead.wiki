@@ -26,9 +26,8 @@ The application is made with JS, json, HTMl and CSS. We will focus on these lang
 [styles.css](https://github.com/Fr3akyBeakyLike/canYouRead/blob/master/Readable%20for%20elder/styles.css)
 
 ## Walking through the code
+### HTML
 In the HTML we will create two blocks. One is the actual application and the other the block is the one displaying the json.
 
-### Block 1
+### JS
 
-
-### Block 2
