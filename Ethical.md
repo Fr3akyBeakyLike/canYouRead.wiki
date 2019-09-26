@@ -4,3 +4,5 @@ Google's API will save data to learn, when used for a business people should kno
 
 An AI measuring your eyes is not always appreciated by people. The AI can't completely say how he did everything except for data he is using right there. It also can't recognise people their ages correctly yet, so working with ages is something to watch out for.
 
+## Worst case scenario
+People around you see your font getting bigger, they can think it's weird. The user doesn't feel right like using the bigger font anymor. Maybe you don't want to let people see your vision isn't as it's supposed to be.
